@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101a2b;
+    border-bottom: 1px solid #263b55;
+}
+
+header h2 {
+    color: white;
+    font-size: 25px;
+}
+
+header h2 span {
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #00e5ff;
+}
+
+.hero-text p {
+    color: #b7c5d8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #00d9ff;
+    color: #06111c;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+    background: #111e30;
+    padding: 20px;
+    border: 1px solid #00d9ff;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #00d9ff33;
+}
+
+.profile img {
+    width: 260px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.profile h2 {
+    margin-top: 15px;
+    color: #00e5ff;
+}
+
+.profile p {
+    margin-top: 8px;
+    color: #b7c5d8;
+}
+
+/* SECTION */
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #00e5ff;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    color: #b7c5d8;
+}
+
+/* GALERI FOTO */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #111e30;
+    border: 1px solid #263b55;
+    border-radius: 12px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #00d9ff55;
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+/* VIDEO */
+.videos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.videos video {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #00d9ff;
+    background: black;
+}
+
+/* KONTAK */
+#contact {
+    background: #101a2b;
+}
+
+#contact p {
+    margin: 15px;
+    color: #b7c5d8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #050a12;
+    color: #8da2bd;
+    border-top: 1px solid #263b55;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .profile img {
+        width: 220px;
+        height: 250px;
+    }
+
+    .gallery,
+    .videos {
+        grid-template-columns: 1fr;
+    }
+}
